@@ -1,0 +1,47 @@
+feature,role,note
+Header_Length,retained,used in all primary models
+Protocol Type,retained,used in all primary models
+Duration,retained,used in all primary models
+Rate,retained,used in all primary models
+Srate,excluded: duplicate,bit-identical to Rate
+Drate,excluded: constant,zero variance across all training rows
+fin_flag_number,retained,used in all primary models
+syn_flag_number,retained,used in all primary models
+rst_flag_number,retained,used in all primary models
+psh_flag_number,retained,used in all primary models
+ack_flag_number,retained,used in all primary models
+ece_flag_number,retained,used in all primary models
+cwr_flag_number,retained,used in all primary models
+ack_count,retained,used in all primary models
+syn_count,retained,used in all primary models
+fin_count,retained,used in all primary models
+rst_count,retained,used in all primary models
+HTTP,retained,used in all primary models
+HTTPS,retained,used in all primary models
+DNS,retained,used in all primary models
+Telnet,retained,used in all primary models
+SMTP,retained,used in all primary models
+SSH,retained,used in all primary models
+IRC,retained,used in all primary models
+TCP,retained,used in all primary models
+UDP,retained,used in all primary models
+DHCP,retained,used in all primary models
+ARP,retained,used in all primary models
+ICMP,retained,used in all primary models
+IGMP,retained,used in all primary models
+IPv,retained,used in all primary models
+LLC,excluded: duplicate,bit-identical to IPv
+Tot sum,retained,used in all primary models
+Min,retained,used in all primary models
+Max,retained,used in all primary models
+AVG,retained,used in all primary models
+Std,retained,used in all primary models
+Tot size,retained,used in all primary models
+IAT,excluded: benchmark artefact,capture-identity leak; gated (Section 4.7)
+Number,retained,used in all primary models
+Magnitue,retained,used in all primary models
+Radius,retained,used in all primary models
+Covariance,retained,used in all primary models
+Variance,retained,used in all primary models
+Weight,retained,used in all primary models
+label,target,21 fine classes / DDoS-vs-rest binary

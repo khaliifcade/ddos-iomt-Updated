@@ -1,0 +1,82 @@
+# BICTP-IoMT — configuration tuned for:
+#   HP ProLiant ML30 Gen10 | Xeon E-2224 (4 cores, no HT) | 63.9 GB RAM | no GPU
+#
+# Changes from the generic config, and why each is defensible in the paper:
+#   * n_jobs pinned to 4 everywhere (physical core count; oversubscription
+#     on a 4-thread CPU makes tree fitting slower, not faster)
+#   * training subsampled, FULL test partition retained — report both sizes
+#   * hidden layers narrowed: with ~45 input features a 512-wide first layer
+#     is overparameterised regardless of hardware, so this is a modelling
+#     improvement that happens to also be faster
+#   * federated client count and rounds reduced; sweep still spans 0-60%
+#   * GRU window subsampled with stride
+seed: 42
+n_repeats: 3                   # was 5; 3 keeps CI reporting honest at this budget
+
+compute:
+  n_jobs: 4
+  torch_threads: 4
+  device: cpu
+
+paths:
+  ciciomt_raw: data/raw/ciciomt2024
+  wustl_raw: data/raw/wustl/wustl-ehms-2020_with_attacks_categories.csv
+  processed: data/processed
+  results: results
+  figures: figures
+  checkpoints: checkpoints
+
+data:
+  dtype: float32
+  drop_duplicates: true
+  wustl_drop: [SrcAddr, DstAddr, SrcMac, DstMac, Sport, Dport]
+  # stratified subsample for FITTING only. Test partition is never subsampled.
+  train_subsample: 1500000
+  subsample_strategy: stratified
+
+gate:                          # Stage 1
+  pts_threshold: 0.65
+  dominance_ratio: 3.0
+  partitions: [ICMP, SYN, TCP, UDP]
+  min_single_feature_mcc: 0.90
+  probe_subsample: 400000      # single-feature probes need far less data
+
+baselines:
+  lr_max_iter: 200             # cap it; unconstrained LR was the 1620-min run
+  lr_subsample: 500000         # linear model, extra rows buy nothing here
+  rf_estimators: 100
+  lgbm_estimators: 200
+
+model:                         # Stages 2-4
+  hidden: [256, 128, 64]
+  residual: true
+  dropout: 0.2
+  lr: 0.001
+  weight_decay: 0.0001
+  batch_size: 8192             # larger batch = fewer Python-loop iterations
+  epochs: 30
+  patience: 5
+  openset_percentile: 99.0
+
+temporal:                      # Stage 5 — the most expensive CPU stage
+  horizons: [1, 3, 5, 10]
+  window: 32
+  window_stride: 4             # 4x fewer sequences; state this in Methods
+  gru_hidden: 96
+  epochs: 8
+  max_sequences: 300000
+
+drift:                         # Stage 6
+  adwin_delta: 0.002
+  rehearsal_size: 20000
+  ewc_lambda: 100.0
+  stream_length: 400000
+
+federated:                     # Stage 7
+  n_clients: 12                # was 20
+  rounds: 20                   # was 30
+  local_epochs: 2
+  client_subsample: 150000
+  poison_rates: [0.0, 0.1, 0.2, 0.3, 0.4, 0.51, 0.6]
+  defenses: [fedavg, krum, median, trimmed_mean, bictp_ledger]
+  trimmed_beta: 0.3            # must be >= max poison rate you want it to survive

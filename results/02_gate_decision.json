@@ -1,0 +1,19 @@
+{
+  "criterion_min_single_feature_mcc": 0.9,
+  "criterion_dominance_ratio": 3.0,
+  "top_feature": "IAT",
+  "top_cross_mcc": 0.937220384621146,
+  "top_cross_std": 0.1187932729281838,
+  "second_feature": "Srate",
+  "second_cross_mcc": 0.17957272679789393,
+  "dominance_ratio_measured": 5.219168864523462,
+  "gated_features": [
+    "IAT"
+  ],
+  "n_partitions": [
+    "ICMP",
+    "SYN",
+    "TCP",
+    "UDP"
+  ]
+}
