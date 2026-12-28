@@ -1,0 +1,11 @@
+,median_nonDDoS,median_DDoS,mean_signed_SHAP
+Rate,7.226818,106.79466,-0.13742521
+rst_count,0.0,0.0,-0.069005944
+fin_count,0.0,0.0,-0.09964672
+Header_Length,110.92,54.0,-0.026216535
+Weight,141.5,141.5,0.070570536
+Number,9.5,9.5,0.047780536
+ack_count,0.0,0.0,-0.03420691
+syn_count,0.0,0.0,-0.0407404
+Tot size,54.0,50.0,-0.11557235
+fin_flag_number,0.0,0.0,-0.02706773

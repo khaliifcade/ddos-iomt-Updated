@@ -1,0 +1,9 @@
+{
+ "n_windows": 65,
+ "window": 25000,
+ "drift_alarms": 31,
+ "static_mean_F1": 0.5804663687283419,
+ "adapt_mean_F1": 0.6951380689731383,
+ "static_mean_err": 0.3221190465921049,
+ "adapt_mean_err": 0.08553976338370416
+}

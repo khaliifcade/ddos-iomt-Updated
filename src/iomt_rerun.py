@@ -19,8 +19,10 @@ Input
   NOTE: the capture label is also used as the capture-session id for the cluster bootstrap. If your
   data keeps the per-file capture id (e.g. "UDP3"), pass --session-col to use it instead.
 
-Outputs (CSV) are written to --out (default ./rerun_out). Every table in the revised manuscript that
-says [AUTHORS: insert ...] maps to one of these files; see README.md.
+  Files written by src/build_processed.py are recognised by their label_family column. There, one
+  capture file = one label_fine value, and that value is the resampling unit of the bootstrap.
+
+Outputs (CSV) are written to --out (default ./rerun_out); README.md maps them to the tables.
 
 Requires: numpy, pandas, scikit-learn, lightgbm, pyarrow; river (optional, for ADWIN).
 """
@@ -37,7 +39,7 @@ from sklearn.metrics import (f1_score, matthews_corrcoef, average_precision_scor
                              precision_score, recall_score, balanced_accuracy_score)
 
 DROP = ['Drate', 'Srate', 'LLC', 'IAT']          # degenerate / redundant / artefactual (Sections IV-A, IV-F)
-SEEDS_DEFAULT = [0, 1, 2, 3, 4]
+SEEDS_DEFAULT = [42, 0, 1, 2, 3]
 
 
 # ------------------------------------------------------------------ data loading
@@ -78,6 +80,18 @@ def load(path, label_col, session_col=None):
         df = pd.concat(parts, ignore_index=True)
     else:
         df = pd.read_parquet(path) if path.endswith('.parquet') else pd.read_csv(path)
+    # processed parquet written by src/build_processed.py
+    if 'label_family' in df.columns:
+        df['label'] = df['label_fine'].astype(str)
+        df['session'] = df['label_fine'].astype(str)
+        df['family'] = df['label_family'].astype(str)
+        df['vector'] = df['protocol_partition'].where(df['protocol_partition'] != 'NA')
+        feats = [c for c in df.columns
+                 if c not in (label_col, 'label', 'session', 'family', 'vector',
+                              'label_fine', 'label_family', 'label_binary', 'protocol_partition')
+                 and pd.api.types.is_numeric_dtype(df[c]) and c not in DROP]
+        df[feats] = df[feats].astype(np.float32)
+        return df, feats
     df['label'] = df[label_col].map(clean_label)
     if session_col and session_col in df:
         df['session'] = df[session_col].astype(str)
@@ -101,6 +115,8 @@ def prep_train(train, feats, seed, frac):
 
 # ------------------------------------------------------------------ models
 def make_model(name, seed, pos_weight):
+    """Settings that produced results/perf_by_seed.csv (Tables 6b and 7b). They differ from the
+    settings of Table 6, which are in make_model_table6() below (use --settings table6)."""
     import lightgbm as lgb
     if name == 'LightGBM':
         return lgb.LGBMClassifier(n_estimators=300, learning_rate=0.1, num_leaves=63,
@@ -116,8 +132,27 @@ def make_model(name, seed, pos_weight):
         return MLPClassifier(hidden_layer_sizes=(128, 64), early_stopping=True, max_iter=50,
                              random_state=seed), True
     raise ValueError(name)
-# NOTE: these hyperparameters are placeholders. Replace them with the ones used in the
-# manuscript so that rerun numbers are comparable with Tables 5-12.
+
+
+def make_model_table6(name, seed, pos_weight):
+    """Settings of the single-run models in Tables 5-9 (src/primary/p7_models.py)."""
+    import lightgbm as lgb
+    if name == 'LightGBM':
+        return lgb.LGBMClassifier(n_estimators=400, num_leaves=64, learning_rate=0.1, subsample=0.8,
+                                  subsample_freq=1, colsample_bytree=0.8, scale_pos_weight=pos_weight,
+                                  random_state=seed, verbose=-1, force_col_wise=True, n_jobs=-1), False
+    if name == 'RandomForest':
+        return RandomForestClassifier(n_estimators=100, min_samples_leaf=2, max_features='sqrt',
+                                      class_weight='balanced_subsample', n_jobs=-1, random_state=seed), False
+    if name == 'DecisionTree':
+        return DecisionTreeClassifier(max_depth=20, min_samples_leaf=20, class_weight='balanced',
+                                      random_state=seed), False
+    if name == 'LogReg':
+        return LogisticRegression(class_weight='balanced', max_iter=400, random_state=seed), True
+    if name == 'MLP':
+        return MLPClassifier(hidden_layer_sizes=(128, 64), max_iter=30, batch_size=2048,
+                             early_stopping=True, n_iter_no_change=4, random_state=seed), True
+    raise ValueError(name)
 
 
 def proba(model, X):
@@ -176,7 +211,7 @@ def cmd_perf(a):
         sc = StandardScaler().fit(Xf)
         for name in a.models:
             t0 = time.time()
-            m, needs_scale = make_model(name, seed, pw)
+            m, needs_scale = (make_model_table6 if a.settings == 'table6' else make_model)(name, seed, pw)
             m.fit(sc.transform(Xf) if needs_scale else Xf, yf)
             T = lambda X: sc.transform(X) if needs_scale else X
             p = proba(m, T(test[feats].values))
@@ -399,9 +434,11 @@ def main():
     ap.add_argument('--seeds', type=int, nargs='+', default=SEEDS_DEFAULT)
     ap.add_argument('--frac', type=float, default=0.2, help='training subsample fraction (paper: 0.2)')
     ap.add_argument('--models', nargs='+', default=['LightGBM', 'RandomForest', 'DecisionTree', 'LogReg', 'MLP'])
+    ap.add_argument('--settings', choices=['table6b', 'table6'], default='table6b',
+                    help='perf only: model settings of Table 6b (default) or of Table 6')
     ap.add_argument('--boot', type=int, default=1000)
     ap.add_argument('--window', type=int, default=25000)
-    ap.add_argument('--perms', type=int, default=20)
+    ap.add_argument('--perms', type=int, default=5)
     ap.add_argument('--delays', type=int, nargs='+', default=[0, 1, 5, 10])
     ap.add_argument('--trees-per-update', type=int, default=10)
     a = ap.parse_args()

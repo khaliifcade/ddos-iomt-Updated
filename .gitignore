@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# project: raw data, processed data and run folders are not published
+data/
+runs/
+rerun_out/
+out/
+*.npz
+*.npy
+*.pkl
+*.parquet
+results_round2/

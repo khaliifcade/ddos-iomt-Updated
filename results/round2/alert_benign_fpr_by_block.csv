@@ -1,0 +1,251 @@
+seed,operating_point,file,block,n,FPR
+42,default 0.5,Benign_test,0,3761,0.002127093858016485
+42,default 0.5,Benign_test,1,3761,0.004785961180537091
+42,default 0.5,Benign_test,2,3761,0.053975006647168304
+42,default 0.5,Benign_test,3,3760,0.027393617021276597
+42,default 0.5,Benign_test,4,3761,0.009837809093326244
+42,default 0.5,Benign_test,5,3761,0.00452007444828503
+42,default 0.5,Benign_test,6,3760,0.0
+42,default 0.5,Benign_test,7,3761,0.0023929805902685457
+42,default 0.5,Benign_test,8,3761,0.0
+42,default 0.5,Benign_test,9,3760,0.00026595744680851064
+42,benign FPR 0.05 on training tail,Benign_test,0,3761,0.05477266684392449
+42,benign FPR 0.05 on training tail,Benign_test,1,3761,0.05530444030842861
+42,benign FPR 0.05 on training tail,Benign_test,2,3761,0.6790747141717628
+42,benign FPR 0.05 on training tail,Benign_test,3,3760,0.37553191489361704
+42,benign FPR 0.05 on training tail,Benign_test,4,3761,0.10954533368784898
+42,benign FPR 0.05 on training tail,Benign_test,5,3761,0.06248338207923425
+42,benign FPR 0.05 on training tail,Benign_test,6,3760,0.002127659574468085
+42,benign FPR 0.05 on training tail,Benign_test,7,3761,0.0513161393246477
+42,benign FPR 0.05 on training tail,Benign_test,8,3761,0.0023929805902685457
+42,benign FPR 0.05 on training tail,Benign_test,9,3760,0.0015957446808510637
+42,benign FPR 0.01 on training tail,Benign_test,0,3761,0.00425418771603297
+42,benign FPR 0.01 on training tail,Benign_test,1,3761,0.006647168306301516
+42,benign FPR 0.01 on training tail,Benign_test,2,3761,0.08428609412390321
+42,benign FPR 0.01 on training tail,Benign_test,3,3760,0.04175531914893617
+42,benign FPR 0.01 on training tail,Benign_test,4,3761,0.012230789683594789
+42,benign FPR 0.01 on training tail,Benign_test,5,3761,0.0069130550385535765
+42,benign FPR 0.01 on training tail,Benign_test,6,3760,0.0
+42,benign FPR 0.01 on training tail,Benign_test,7,3761,0.00425418771603297
+42,benign FPR 0.01 on training tail,Benign_test,8,3761,0.0
+42,benign FPR 0.01 on training tail,Benign_test,9,3760,0.00026595744680851064
+42,benign FPR 0.005 on training tail,Benign_test,0,3761,0.0005317734645041213
+42,benign FPR 0.005 on training tail,Benign_test,1,3761,0.0031906407870247273
+42,benign FPR 0.005 on training tail,Benign_test,2,3761,0.03004520074448285
+42,benign FPR 0.005 on training tail,Benign_test,3,3760,0.016223404255319148
+42,benign FPR 0.005 on training tail,Benign_test,4,3761,0.007710715235309758
+42,benign FPR 0.005 on training tail,Benign_test,5,3761,0.0023929805902685457
+42,benign FPR 0.005 on training tail,Benign_test,6,3760,0.0
+42,benign FPR 0.005 on training tail,Benign_test,7,3761,0.0007976601967561818
+42,benign FPR 0.005 on training tail,Benign_test,8,3761,0.0
+42,benign FPR 0.005 on training tail,Benign_test,9,3760,0.0
+42,benign FPR 0.001 on training tail,Benign_test,0,3761,0.0
+42,benign FPR 0.001 on training tail,Benign_test,1,3761,0.0005317734645041213
+42,benign FPR 0.001 on training tail,Benign_test,2,3761,0.0026588673225206062
+42,benign FPR 0.001 on training tail,Benign_test,3,3760,0.0007978723404255319
+42,benign FPR 0.001 on training tail,Benign_test,4,3761,0.0007976601967561818
+42,benign FPR 0.001 on training tail,Benign_test,5,3761,0.00026588673225206064
+42,benign FPR 0.001 on training tail,Benign_test,6,3760,0.0
+42,benign FPR 0.001 on training tail,Benign_test,7,3761,0.0
+42,benign FPR 0.001 on training tail,Benign_test,8,3761,0.0
+42,benign FPR 0.001 on training tail,Benign_test,9,3760,0.0
+0,default 0.5,Benign_test,0,3761,0.0069130550385535765
+0,default 0.5,Benign_test,1,3761,0.0050518479127891515
+0,default 0.5,Benign_test,2,3761,0.0648763626695028
+0,default 0.5,Benign_test,3,3760,0.0675531914893617
+0,default 0.5,Benign_test,4,3761,0.007976601967561819
+0,default 0.5,Benign_test,5,3761,0.007710715235309758
+0,default 0.5,Benign_test,6,3760,0.0
+0,default 0.5,Benign_test,7,3761,0.00452007444828503
+0,default 0.5,Benign_test,8,3761,0.0
+0,default 0.5,Benign_test,9,3760,0.0
+0,benign FPR 0.05 on training tail,Benign_test,0,3761,0.06168572188247806
+0,benign FPR 0.05 on training tail,Benign_test,1,3761,0.058760967827705395
+0,benign FPR 0.05 on training tail,Benign_test,2,3761,0.7269343259771337
+0,benign FPR 0.05 on training tail,Benign_test,3,3760,0.34388297872340423
+0,benign FPR 0.05 on training tail,Benign_test,4,3761,0.10901356022334485
+0,benign FPR 0.05 on training tail,Benign_test,5,3761,0.0675352299920234
+0,benign FPR 0.05 on training tail,Benign_test,6,3760,0.0023936170212765957
+0,benign FPR 0.05 on training tail,Benign_test,7,3761,0.046264291411858546
+0,benign FPR 0.05 on training tail,Benign_test,8,3761,0.0026588673225206062
+0,benign FPR 0.05 on training tail,Benign_test,9,3760,0.0010638297872340426
+0,benign FPR 0.01 on training tail,Benign_test,0,3761,0.010369582557830364
+0,benign FPR 0.01 on training tail,Benign_test,1,3761,0.010369582557830364
+0,benign FPR 0.01 on training tail,Benign_test,2,3761,0.12416910396171231
+0,benign FPR 0.01 on training tail,Benign_test,3,3760,0.1997340425531915
+0,benign FPR 0.01 on training tail,Benign_test,4,3761,0.015687317202871576
+0,benign FPR 0.01 on training tail,Benign_test,5,3761,0.010901356022334486
+0,benign FPR 0.01 on training tail,Benign_test,6,3760,0.0
+0,benign FPR 0.01 on training tail,Benign_test,7,3761,0.006381281574049455
+0,benign FPR 0.01 on training tail,Benign_test,8,3761,0.0
+0,benign FPR 0.01 on training tail,Benign_test,9,3760,0.0
+0,benign FPR 0.005 on training tail,Benign_test,0,3761,0.006381281574049455
+0,benign FPR 0.005 on training tail,Benign_test,1,3761,0.004785961180537091
+0,benign FPR 0.005 on training tail,Benign_test,2,3761,0.060622174953469825
+0,benign FPR 0.005 on training tail,Benign_test,3,3760,0.05079787234042553
+0,benign FPR 0.005 on training tail,Benign_test,4,3761,0.007178941770805637
+0,benign FPR 0.005 on training tail,Benign_test,5,3761,0.0058495081095453335
+0,benign FPR 0.005 on training tail,Benign_test,6,3760,0.0
+0,benign FPR 0.005 on training tail,Benign_test,7,3761,0.003722414251528849
+0,benign FPR 0.005 on training tail,Benign_test,8,3761,0.0
+0,benign FPR 0.005 on training tail,Benign_test,9,3760,0.0
+0,benign FPR 0.001 on training tail,Benign_test,0,3761,0.0018612071257644244
+0,benign FPR 0.001 on training tail,Benign_test,1,3761,0.0010635469290082426
+0,benign FPR 0.001 on training tail,Benign_test,2,3761,0.010635469290082425
+0,benign FPR 0.001 on training tail,Benign_test,3,3760,0.005851063829787234
+0,benign FPR 0.001 on training tail,Benign_test,4,3761,0.0015953203935123637
+0,benign FPR 0.001 on training tail,Benign_test,5,3761,0.0013294336612603031
+0,benign FPR 0.001 on training tail,Benign_test,6,3760,0.0
+0,benign FPR 0.001 on training tail,Benign_test,7,3761,0.0005317734645041213
+0,benign FPR 0.001 on training tail,Benign_test,8,3761,0.0
+0,benign FPR 0.001 on training tail,Benign_test,9,3760,0.0
+1,default 0.5,Benign_test,0,3761,0.0026588673225206062
+1,default 0.5,Benign_test,1,3761,0.00452007444828503
+1,default 0.5,Benign_test,2,3761,0.2079234246211114
+1,default 0.5,Benign_test,3,3760,0.23324468085106384
+1,default 0.5,Benign_test,4,3761,0.007444828503057698
+1,default 0.5,Benign_test,5,3761,0.00425418771603297
+1,default 0.5,Benign_test,6,3760,0.0005319148936170213
+1,default 0.5,Benign_test,7,3761,0.0029247540547726668
+1,default 0.5,Benign_test,8,3761,0.0
+1,default 0.5,Benign_test,9,3760,0.0
+1,benign FPR 0.05 on training tail,Benign_test,0,3761,0.061951608614730126
+1,benign FPR 0.05 on training tail,Benign_test,1,3761,0.05557032704068067
+1,benign FPR 0.05 on training tail,Benign_test,2,3761,0.7487370380218027
+1,benign FPR 0.05 on training tail,Benign_test,3,3760,0.37101063829787234
+1,benign FPR 0.05 on training tail,Benign_test,4,3761,0.11645838872640256
+1,benign FPR 0.05 on training tail,Benign_test,5,3761,0.07152353097580431
+1,benign FPR 0.05 on training tail,Benign_test,6,3760,0.0026595744680851063
+1,benign FPR 0.05 on training tail,Benign_test,7,3761,0.05344323318266418
+1,benign FPR 0.05 on training tail,Benign_test,8,3761,0.0034565275192767883
+1,benign FPR 0.05 on training tail,Benign_test,9,3760,0.0010638297872340426
+1,benign FPR 0.01 on training tail,Benign_test,0,3761,0.0069130550385535765
+1,benign FPR 0.01 on training tail,Benign_test,1,3761,0.007444828503057698
+1,benign FPR 0.01 on training tail,Benign_test,2,3761,0.42329167774528054
+1,benign FPR 0.01 on training tail,Benign_test,3,3760,0.27313829787234045
+1,benign FPR 0.01 on training tail,Benign_test,4,3761,0.014091996809359212
+1,benign FPR 0.01 on training tail,Benign_test,5,3761,0.009306035628822122
+1,benign FPR 0.01 on training tail,Benign_test,6,3760,0.0005319148936170213
+1,benign FPR 0.01 on training tail,Benign_test,7,3761,0.007710715235309758
+1,benign FPR 0.01 on training tail,Benign_test,8,3761,0.0
+1,benign FPR 0.01 on training tail,Benign_test,9,3760,0.0
+1,benign FPR 0.005 on training tail,Benign_test,0,3761,0.0023929805902685457
+1,benign FPR 0.005 on training tail,Benign_test,1,3761,0.00425418771603297
+1,benign FPR 0.005 on training tail,Benign_test,2,3761,0.17548524328636
+1,benign FPR 0.005 on training tail,Benign_test,3,3760,0.22074468085106383
+1,benign FPR 0.005 on training tail,Benign_test,4,3761,0.006381281574049455
+1,benign FPR 0.005 on training tail,Benign_test,5,3761,0.003722414251528849
+1,benign FPR 0.005 on training tail,Benign_test,6,3760,0.00026595744680851064
+1,benign FPR 0.005 on training tail,Benign_test,7,3761,0.0026588673225206062
+1,benign FPR 0.005 on training tail,Benign_test,8,3761,0.0
+1,benign FPR 0.005 on training tail,Benign_test,9,3760,0.0
+1,benign FPR 0.001 on training tail,Benign_test,0,3761,0.0007976601967561818
+1,benign FPR 0.001 on training tail,Benign_test,1,3761,0.0005317734645041213
+1,benign FPR 0.001 on training tail,Benign_test,2,3761,0.023663919170433395
+1,benign FPR 0.001 on training tail,Benign_test,3,3760,0.16941489361702128
+1,benign FPR 0.001 on training tail,Benign_test,4,3761,0.0018612071257644244
+1,benign FPR 0.001 on training tail,Benign_test,5,3761,0.0007976601967561818
+1,benign FPR 0.001 on training tail,Benign_test,6,3760,0.0
+1,benign FPR 0.001 on training tail,Benign_test,7,3761,0.00026588673225206064
+1,benign FPR 0.001 on training tail,Benign_test,8,3761,0.0
+1,benign FPR 0.001 on training tail,Benign_test,9,3760,0.0
+2,default 0.5,Benign_test,0,3761,0.0058495081095453335
+2,default 0.5,Benign_test,1,3761,0.006381281574049455
+2,default 0.5,Benign_test,2,3761,0.15102366391917044
+2,default 0.5,Benign_test,3,3760,0.23563829787234042
+2,default 0.5,Benign_test,4,3761,0.01276256314809891
+2,default 0.5,Benign_test,5,3761,0.0058495081095453335
+2,default 0.5,Benign_test,6,3760,0.0
+2,default 0.5,Benign_test,7,3761,0.0034565275192767883
+2,default 0.5,Benign_test,8,3761,0.0
+2,default 0.5,Benign_test,9,3760,0.00026595744680851064
+2,benign FPR 0.05 on training tail,Benign_test,0,3761,0.06035628822121776
+2,benign FPR 0.05 on training tail,Benign_test,1,3761,0.05743153416644509
+2,benign FPR 0.05 on training tail,Benign_test,2,3761,0.7213507045998405
+2,benign FPR 0.05 on training tail,Benign_test,3,3760,0.36356382978723406
+2,benign FPR 0.05 on training tail,Benign_test,4,3761,0.11167242754586545
+2,benign FPR 0.05 on training tail,Benign_test,5,3761,0.06780111672427545
+2,benign FPR 0.05 on training tail,Benign_test,6,3760,0.0015957446808510637
+2,benign FPR 0.05 on training tail,Benign_test,7,3761,0.04653017814411061
+2,benign FPR 0.05 on training tail,Benign_test,8,3761,0.0013294336612603031
+2,benign FPR 0.05 on training tail,Benign_test,9,3760,0.0005319148936170213
+2,benign FPR 0.01 on training tail,Benign_test,0,3761,0.009837809093326244
+2,benign FPR 0.01 on training tail,Benign_test,1,3761,0.00904014889657006
+2,benign FPR 0.01 on training tail,Benign_test,2,3761,0.3052379686253656
+2,benign FPR 0.01 on training tail,Benign_test,3,3760,0.2680851063829787
+2,benign FPR 0.01 on training tail,Benign_test,4,3761,0.01728263759638394
+2,benign FPR 0.01 on training tail,Benign_test,5,3761,0.009837809093326244
+2,benign FPR 0.01 on training tail,Benign_test,6,3760,0.00026595744680851064
+2,benign FPR 0.01 on training tail,Benign_test,7,3761,0.005583621377293273
+2,benign FPR 0.01 on training tail,Benign_test,8,3761,0.0
+2,benign FPR 0.01 on training tail,Benign_test,9,3760,0.00026595744680851064
+2,benign FPR 0.005 on training tail,Benign_test,0,3761,0.003722414251528849
+2,benign FPR 0.005 on training tail,Benign_test,1,3761,0.003988300983780909
+2,benign FPR 0.005 on training tail,Benign_test,2,3761,0.06939643711778783
+2,benign FPR 0.005 on training tail,Benign_test,3,3760,0.21808510638297873
+2,benign FPR 0.005 on training tail,Benign_test,4,3761,0.010103695825578303
+2,benign FPR 0.005 on training tail,Benign_test,5,3761,0.003988300983780909
+2,benign FPR 0.005 on training tail,Benign_test,6,3760,0.0
+2,benign FPR 0.005 on training tail,Benign_test,7,3761,0.0015953203935123637
+2,benign FPR 0.005 on training tail,Benign_test,8,3761,0.0
+2,benign FPR 0.005 on training tail,Benign_test,9,3760,0.00026595744680851064
+2,benign FPR 0.001 on training tail,Benign_test,0,3761,0.0005317734645041213
+2,benign FPR 0.001 on training tail,Benign_test,1,3761,0.0005317734645041213
+2,benign FPR 0.001 on training tail,Benign_test,2,3761,0.01701675086413188
+2,benign FPR 0.001 on training tail,Benign_test,3,3760,0.08856382978723404
+2,benign FPR 0.001 on training tail,Benign_test,4,3761,0.002127093858016485
+2,benign FPR 0.001 on training tail,Benign_test,5,3761,0.00026588673225206064
+2,benign FPR 0.001 on training tail,Benign_test,6,3760,0.0
+2,benign FPR 0.001 on training tail,Benign_test,7,3761,0.00026588673225206064
+2,benign FPR 0.001 on training tail,Benign_test,8,3761,0.0
+2,benign FPR 0.001 on training tail,Benign_test,9,3760,0.0
+3,default 0.5,Benign_test,0,3761,0.0018612071257644244
+3,default 0.5,Benign_test,1,3761,0.003722414251528849
+3,default 0.5,Benign_test,2,3761,0.10183461845253922
+3,default 0.5,Benign_test,3,3760,0.07579787234042554
+3,default 0.5,Benign_test,4,3761,0.00850837543206594
+3,default 0.5,Benign_test,5,3761,0.0053177346450412125
+3,default 0.5,Benign_test,6,3760,0.00026595744680851064
+3,default 0.5,Benign_test,7,3761,0.0034565275192767883
+3,default 0.5,Benign_test,8,3761,0.0005317734645041213
+3,default 0.5,Benign_test,9,3760,0.0
+3,benign FPR 0.05 on training tail,Benign_test,0,3761,0.057165647434193036
+3,benign FPR 0.05 on training tail,Benign_test,1,3761,0.05503855357617655
+3,benign FPR 0.05 on training tail,Benign_test,2,3761,0.7287955331028981
+3,benign FPR 0.05 on training tail,Benign_test,3,3760,0.3569148936170213
+3,benign FPR 0.05 on training tail,Benign_test,4,3761,0.10555703270406806
+3,benign FPR 0.05 on training tail,Benign_test,5,3761,0.061951608614730126
+3,benign FPR 0.05 on training tail,Benign_test,6,3760,0.002127659574468085
+3,benign FPR 0.05 on training tail,Benign_test,7,3761,0.043605424089337944
+3,benign FPR 0.05 on training tail,Benign_test,8,3761,0.00425418771603297
+3,benign FPR 0.05 on training tail,Benign_test,9,3760,0.0005319148936170213
+3,benign FPR 0.01 on training tail,Benign_test,0,3761,0.0050518479127891515
+3,benign FPR 0.01 on training tail,Benign_test,1,3761,0.007178941770805637
+3,benign FPR 0.01 on training tail,Benign_test,2,3761,0.2565806966232385
+3,benign FPR 0.01 on training tail,Benign_test,3,3760,0.18776595744680852
+3,benign FPR 0.01 on training tail,Benign_test,4,3761,0.013294336612603031
+3,benign FPR 0.01 on training tail,Benign_test,5,3761,0.00904014889657006
+3,benign FPR 0.01 on training tail,Benign_test,6,3760,0.0005319148936170213
+3,benign FPR 0.01 on training tail,Benign_test,7,3761,0.0058495081095453335
+3,benign FPR 0.01 on training tail,Benign_test,8,3761,0.0005317734645041213
+3,benign FPR 0.01 on training tail,Benign_test,9,3760,0.00026595744680851064
+3,benign FPR 0.005 on training tail,Benign_test,0,3761,0.0018612071257644244
+3,benign FPR 0.005 on training tail,Benign_test,1,3761,0.0029247540547726668
+3,benign FPR 0.005 on training tail,Benign_test,2,3761,0.0810954533368785
+3,benign FPR 0.005 on training tail,Benign_test,3,3760,0.056914893617021275
+3,benign FPR 0.005 on training tail,Benign_test,4,3761,0.0069130550385535765
+3,benign FPR 0.005 on training tail,Benign_test,5,3761,0.004785961180537091
+3,benign FPR 0.005 on training tail,Benign_test,6,3760,0.00026595744680851064
+3,benign FPR 0.005 on training tail,Benign_test,7,3761,0.0023929805902685457
+3,benign FPR 0.005 on training tail,Benign_test,8,3761,0.0005317734645041213
+3,benign FPR 0.005 on training tail,Benign_test,9,3760,0.0
+3,benign FPR 0.001 on training tail,Benign_test,0,3761,0.0005317734645041213
+3,benign FPR 0.001 on training tail,Benign_test,1,3761,0.0005317734645041213
+3,benign FPR 0.001 on training tail,Benign_test,2,3761,0.007710715235309758
+3,benign FPR 0.001 on training tail,Benign_test,3,3760,0.00425531914893617
+3,benign FPR 0.001 on training tail,Benign_test,4,3761,0.002127093858016485
+3,benign FPR 0.001 on training tail,Benign_test,5,3761,0.0007976601967561818
+3,benign FPR 0.001 on training tail,Benign_test,6,3760,0.0
+3,benign FPR 0.001 on training tail,Benign_test,7,3761,0.0005317734645041213
+3,benign FPR 0.001 on training tail,Benign_test,8,3761,0.0
+3,benign FPR 0.001 on training tail,Benign_test,9,3760,0.0

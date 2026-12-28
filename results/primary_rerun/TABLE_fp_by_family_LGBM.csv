@@ -1,0 +1,6 @@
+fam,n,FP,FP_rate,share_of_all_FP
+Benign,37607,0,0.0,0.0
+DoS,428312,144231,0.33674284166682233,100.0
+MQTT-Malformed,1747,0,0.0,0.0
+Recon,27676,0,0.0,0.0
+Spoofing,1744,0,0.0,0.0
